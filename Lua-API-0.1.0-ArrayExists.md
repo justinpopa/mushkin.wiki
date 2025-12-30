@@ -1,0 +1,15 @@
+# ArrayExists
+
+**Category:** [[Array Functions|Lua-API-0.1.0-Arrays]]
+
+```lua
+world.ArrayExists(...)
+```
+
+ArrayExists - Check if an array exists
+
+Lua: exists = ArrayExists(name)
+
+---
+
+*Source: `world_arrays.cpp` line 213*
