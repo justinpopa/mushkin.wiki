@@ -12,15 +12,14 @@
 - [[MiniWindows]]
 
 **Lua Scripting**
-- [[API Reference|Lua-API-0.3.0]]
-  - [[Output Functions|Lua-API-0.3.0-Output]]
-  - [[Trigger Functions|Lua-API-0.3.0-Triggers]]
-  - [[Alias Functions|Lua-API-0.3.0-Aliases]]
-  - [[Timer Functions|Lua-API-0.3.0-Timers]]
-  - [[MiniWindow Functions|Lua-API-0.3.0-MiniWindows]]
-  - [[Database Functions|Lua-API-0.3.0-Database]]
-  - [[Plugin Functions|Lua-API-0.3.0-Plugins]]
-  - [[All Categories...|Lua-API-0.3.0]]
+- [[API Reference|Lua-API-0.0.0-dev]]
+  - [[Output Functions|Lua-API-0.0.0-dev-Output]]
+  - [[Trigger Functions|Lua-API-0.0.0-dev-Triggers]]
+  - [[Alias Functions|Lua-API-0.0.0-dev-Aliases]]
+  - [[Timer Functions|Lua-API-0.0.0-dev-Timers]]
+  - [[Database Functions|Lua-API-0.0.0-dev-Database]]
+  - [[Plugin Functions|Lua-API-0.0.0-dev-Plugins]]
+  - [[All Categories...|Lua-API-0.0.0-dev]]
 
 **Development**
 - [[Building from Source]]
